@@ -106,17 +106,17 @@
   };
   lite-xl-plugins = {
     pname = "lite-xl-plugins";
-    version = "6e4aa640d679decd67d2c0b677ede52ef70a7bf9";
+    version = "91854e472ed6d7a4ff2f636599d8327a32419857";
     src = fetchgit {
       url = "https://github.com/lite-xl/lite-xl-plugins";
-      rev = "6e4aa640d679decd67d2c0b677ede52ef70a7bf9";
+      rev = "91854e472ed6d7a4ff2f636599d8327a32419857";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Z8N1ZnCraWk87apOCO1INLduA9sN8LOQXh8M30xTyXQ=";
+      sha256 = "sha256-q4OBoJkTkvCI2dkt78oBj5iX8JCUx2TwIvKz9wUTOcg=";
     };
-    date = "2026-10-12";
+    date = "2026-12-19";
   };
   plg-container = {
     pname = "plg-container";

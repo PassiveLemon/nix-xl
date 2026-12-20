@@ -165,7 +165,7 @@
     },
     "lite-xl-plugins": {
         "cargoLock": null,
-        "date": "2026-10-12",
+        "date": "2026-12-19",
         "extract": null,
         "name": "lite-xl-plugins",
         "passthru": null,
@@ -175,13 +175,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "6e4aa640d679decd67d2c0b677ede52ef70a7bf9",
-            "sha256": "sha256-Z8N1ZnCraWk87apOCO1INLduA9sN8LOQXh8M30xTyXQ=",
+            "rev": "91854e472ed6d7a4ff2f636599d8327a32419857",
+            "sha256": "sha256-q4OBoJkTkvCI2dkt78oBj5iX8JCUx2TwIvKz9wUTOcg=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/lite-xl/lite-xl-plugins"
         },
-        "version": "6e4aa640d679decd67d2c0b677ede52ef70a7bf9"
+        "version": "91854e472ed6d7a4ff2f636599d8327a32419857"
     },
     "plg-container": {
         "cargoLock": null,
